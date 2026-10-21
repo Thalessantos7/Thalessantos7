@@ -59,7 +59,7 @@
 
 <img src="https://github-readme-stats.vercel.app/api?username=Thalessantos7&show_icons=true&theme=tokyonight&bg_color=000508&title_color=00F0FF&text_color=A9B1D6&icon_color=00F0FF&border_color=003366&hide_border=false" height="195" alt="GitHub Stats" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Thalessantos7&layout=compact&theme=tokyonight&bg_color=000508&title_color=00F0FF&text_color=A9B1D6&icon_color=00F0FF&border_color=003366&hide_border=false" height="195" alt="Top Languages" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Thalessantos7&theme=tokyonight&background=000508&ring=00F0FF&fire=00F0FF&currStreakNum=A5B1D6&currStreakLabel=00F0FF&sideNums=A5B1D6&sideLabels=A5B1D6&dates=A5B1D6&stroke=003366&border=003366&timezone=America/Fortaleza&v=1" alt="GitHub Streak" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Thalessantos7&theme=tokyonight&background=000508&ring=00F0FF&fire=00F0FF&currStreakNum=A5B1D6&currStreakLabel=00F0FF&sideNums=A5B1D6&sideLabels=A5B1D6&dates=A5B1D6&stroke=003366&border=003366&timezone=America/Fortaleza&v=2" alt="GitHub Streak" />
 <br/>
 
 <div align="center">
