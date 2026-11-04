@@ -1,10 +1,8 @@
 <div align="center">
-  <!-- Banner Personalizado -->
   <img src="https://capsule-render.vercel.app/api?type=waving&color=000508&height=220&section=header&text=Thales%20Santos&fontSize=60&fontColor=00F0FF&animation=fadeIn&desc=Back-End%20Developer&descAlignY=70&descSize=20" width="100%"/>
 </div>
 
 <div align="center">
-  <!-- Typing Animation -->
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00F0FF&center=true&vCenter=true&width=450&lines=Desenvolvedor+Back-End" alt="Typing SVG" />
   </a>
@@ -13,7 +11,6 @@
 <br/>
 
 <div align="center">
-  <!-- Redes Sociais -->
   <a href="https://www.linkedin.com/in/thales-santos7">
     <img src="https://img.shields.io/badge/LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
@@ -50,15 +47,15 @@
 ## 🚀 Projetos em Destaque
 
 <a href="https://github.com/Thalessantos7/spring-boot-finance-api">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Thalessantos7&repo=spring-boot-finance-api&theme=tokyonight&bg_color=000508&title_color=00F0FF&text_color=A9B1D6&icon_color=00F0FF&border_color=003366" alt="Spring Boot Finance API" />
+  <img src="https://opengraph.githubassets.com/1/Thalessantos7/spring-boot-finance-api" alt="Spring Boot Finance API" width="400" style="border-radius: 10px;"/>
 </a>
 
 ---
 
 ## 📊 Estatísticas
 
-<img src="https://github-readme-stats.vercel.app/api?username=Thalessantos7&show_icons=true&theme=tokyonight&bg_color=000508&title_color=00F0FF&text_color=A9B1D6&icon_color=00F0FF&border_color=003366&hide_border=false" height="195" alt="GitHub Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Thalessantos7&layout=compact&theme=tokyonight&bg_color=000508&title_color=00F0FF&text_color=A9B1D6&icon_color=00F0FF&border_color=003366&hide_border=false" height="195" alt="Top Languages" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Thalessantos7&theme=tokyonight" alt="GitHub Stats" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Thalessantos7&theme=tokyonight" alt="Top Languages" />
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Thalessantos7&theme=tokyonight&background=000508&ring=00F0FF&fire=00F0FF&currStreakNum=A5B1D6&currStreakLabel=00F0FF&sideNums=A5B1D6&sideLabels=A5B1D6&dates=A5B1D6&stroke=003366&border=003366&timezone=America/Fortaleza&v=2" alt="GitHub Streak" />
 <br/>
 
