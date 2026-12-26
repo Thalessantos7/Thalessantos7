@@ -59,9 +59,3 @@
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Thalessantos7&theme=tokyonight" alt="Top Languages" />
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Thalessantos7&theme=tokyonight&background=000508&ring=00F0FF&fire=00F0FF&currStreakNum=A5B1D6&currStreakLabel=00F0FF&sideNums=A5B1D6&sideLabels=A5B1D6&dates=A5B1D6&stroke=003366&border=003366&timezone=America/Fortaleza&v=2" alt="GitHub Streak" />
 <br/>
-
-<div align="center">
-  <p align="center">
-    <code>&lt;/&gt; Desenvolvido por Thales Santos</code>
-  </p>
-</div>
